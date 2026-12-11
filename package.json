@@ -1,0 +1,17 @@
+{
+  "name": "divyansh-public-portfolio-template",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --filter @divyansh/public dev",
+    "build": "pnpm --filter @divyansh/shared build && pnpm --filter @divyansh/public build",
+    "typecheck": "pnpm --filter @divyansh/shared build && pnpm -r typecheck",
+    "test": "pnpm --filter @divyansh/shared test && pnpm --filter @divyansh/public test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
